@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - OualiCode</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">OualiCode</div>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li><button class="theme-toggle" id="themeToggle"><i class="fas fa-moon"></i></button></li>
+                </ul>
+                <a href="contact.html" class="hire-btn">Hire Me</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>My <span class="highlight">Portfolio</span></h1>
+            <p>Showcase of recent projects and case studies</p>
+        </div>
+    </section>
+
+    <!-- Filter -->
+    <section class="portfolio-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web-design">Web Design</button>
+                <button class="filter-btn" data-filter="e-commerce">E-commerce</button>
+                <button class="filter-btn" data-filter="brand">Branding</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section class="portfolio-grid">
+        <div class="container">
+            <div class="gallery">
+                <!-- Project 1 -->
+                <div class="portfolio-item" data-category="web-design">
+                    <img src="https://via.placeholder.com/500x300/e8f5e9/27ae60?text=E-Commerce+Platform" alt="E-Commerce Platform">
+                    <div class="portfolio-overlay">
+                        <h3>E-Commerce Platform</h3>
+                        <p>Modern online store with advanced features</p>
+                        <a href="#" class="portfolio-link"><i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="portfolio-item" data-category="e-commerce">
+                    <img src="https://via.placeholder.com/500x300/e8f5e9/27ae60?text=Fashion+Store" alt="Fashion Store">
+                    <div class="portfolio-overlay">
+                        <h3>Fashion Store</h3>
+                        <p>Elegant design with smooth checkout flow</p>
+                        <a href="#" class="portfolio-link"><i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="portfolio-item" data-category="brand">
+                    <img src="https://via.placeholder.com/500x300/e8f5e9/27ae60?text=Brand+Identity" alt="Brand Identity">
+                    <div class="portfolio-overlay">
+                        <h3>Brand Identity</h3>
+                        <p>Complete branding package for startup</p>
+                        <a href="#" class="portfolio-link"><i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="portfolio-item" data-category="web-design">
+                    <img src="https://via.placeholder.com/500x300/e8f5e9/27ae60?text=SaaS+Dashboard" alt="SaaS Dashboard">
+                    <div class="portfolio-overlay">
+                        <h3>SaaS Dashboard</h3>
+                        <p>Analytics platform with real-time data</p>
+                        <a href="#" class="portfolio-link"><i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="portfolio-item" data-category="mobile">
+                    <img src="https://via.placeholder.com/500x300/e8f5e9/27ae60?text=Mobile+App" alt="Mobile App">
+                    <div class="portfolio-overlay">
+                        <h3>Mobile App Design</h3>
+                        <p>iOS and Android app interface design</p>
+                        <a href="#" class="portfolio-link"><i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="portfolio-item" data-category="e-commerce">
+                    <img src="https://via.placeholder.com/500x300/e8f5e9/27ae60?text=Food+Delivery" alt="Food Delivery">
+                    <div class="portfolio-overlay">
+                        <h3>Food Delivery App</h3>
+                        <p>Seamless ordering experience</p>
+                        <a href="#" class="portfolio-link"><i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 7 -->
+                <div class="portfolio-item" data-category="brand">
+                    <img src="https://via.placeholder.com/500x300/e8f5e9/27ae60?text=Logo+Design" alt="Logo Design">
+                    <div class="portfolio-overlay">
+                        <h3>Logo Design</h3>
+                        <p>Memorable logo for tech company</p>
+                        <a href="#" class="portfolio-link"><i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 8 -->
+                <div class="portfolio-item" data-category="web-design">
+                    <img src="https://via.placeholder.com/500x300/e8f5e9/27ae60?text=Corporate+Website" alt="Corporate Website">
+                    <div class="portfolio-overlay">
+                        <h3>Corporate Website</h3>
+                        <p>Professional B2B solution</p>
+                        <a href="#" class="portfolio-link"><i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 9 -->
+                <div class="portfolio-item" data-category="mobile">
+                    <img src="https://via.placeholder.com/500x300/e8f5e9/27ae60?text=Fitness+Tracker" alt="Fitness Tracker">
+                    <div class="portfolio-overlay">
+                        <h3>Fitness Tracker App</h3>
+                        <p>Health monitoring mobile application</p>
+                        <a href="#" class="portfolio-link"><i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies -->
+    <section class="case-studies">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured <span class="highlight">Case Studies</span></h2>
+                <p>In-depth look at selected projects</p>
+            </div>
+            
+            <div class="case-study">
+                <div class="case-study-image">
+                    <img src="https://via.placeholder.com/600x400/e8f5e9/27ae60?text=Case+Study+1" alt="Case Study">
+                </div>
+                <div class="case-study-content">
+                    <h3>E-Commerce Platform Redesign</h3>
+                    <p><strong>Challenge:</strong> An established e-commerce company was experiencing high bounce rates and low conversion rates on their outdated website.</p>
+                    <p><strong>Solution:</strong> Complete redesign with modern UX principles, streamlined checkout process, and mobile optimization.</p>
+                    <p><strong>Results:</strong> 45% increase in conversion rate, 60% reduction in bounce rate, 3x improvement in mobile sales.</p>
+                    <div class="case-study-tags">
+                        <span class="tag">Web Design</span>
+                        <span class="tag">Development</span>
+                        <span class="tag">UX/UI</span>
+                    </div>
+                    <a href="#" class="btn btn-primary">View Full Case Study</a>
+                </div>
+            </div>
+
+            <div class="case-study">
+                <div class="case-study-image">
+                    <img src="https://via.placeholder.com/600x400/e8f5e9/27ae60?text=Case+Study+2" alt="Case Study">
+                </div>
+                <div class="case-study-content">
+                    <h3>SaaS Dashboard Development</h3>
+                    <p><strong>Challenge:</strong> Building a complex analytics dashboard for enterprise clients with real-time data visualization needs.</p>
+                    <p><strong>Solution:</strong> Custom-built dashboard with advanced charting, real-time updates, and intuitive data filtering.</p>
+                    <p><strong>Results:</strong> Improved user engagement by 75%, reduced data query time by 80%, 5-star user satisfaction rating.</p>
+                    <div class="case-study-tags">
+                        <span class="tag">Development</span>
+                        <span class="tag">UI Design</span>
+                        <span class="tag">Performance</span>
+                    </div>
+                    <a href="#" class="btn btn-primary">View Full Case Study</a>
+                </div>
+            </div>
+
+            <div class="case-study">
+                <div class="case-study-image">
+                    <img src="https://via.placeholder.com/600x400/e8f5e9/27ae60?text=Case+Study+3" alt="Case Study">
+                </div>
+                <div class="case-study-content">
+                    <h3>Mobile App Launch</h3>
+                    <p><strong>Challenge:</strong> Startup needed to launch their fitness tracking app with a tight deadline and limited budget.</p>
+                    <p><strong>Solution:</strong> Agile development approach with MVP strategy, focusing on core features for quick launch.</p>
+                    <p><strong>Results:</strong> Successfully launched on both iOS and Android, 50k downloads in first month, 4.8 app store rating.</p>
+                    <div class="case-study-tags">
+                        <span class="tag">Mobile Design</span>
+                        <span class="tag">App Development</span>
+                        <span class="tag">Strategy</span>
+                    </div>
+                    <a href="#" class="btn btn-primary">View Full Case Study</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>OualiCode</h4>
+                    <p>Creating digital experiences that inspire and engage.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Web Design</a></li>
+                        <li><a href="services.html">Development</a></li>
+                        <li><a href="services.html">Consulting</a></li>
+                        <li><a href="services.html">Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="mailto:hello@oualcode.com">hello@oualcode.com</a></li>
+                        <li><a href="tel:+1234567890">+1 (234) 567-890</a></li>
+                        <li>123 Design Street<br>Creative City, CC 12345</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 OualiCode. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - OualiCode</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">OualiCode</div>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li><a href="blog.html" class="nav-link active">Blog</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li><button class="theme-toggle" id="themeToggle"><i class="fas fa-moon"></i></button></li>
+                </ul>
+                <a href="contact.html" class="hire-btn">Hire Me</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>My <span class="highlight">Blog</span></h1>
+            <p>Insights, tips, and stories from the world of web development</p>
+        </div>
+    </section>
+
+    <!-- Blog Search & Filter -->
+    <section class="blog-search">
+        <div class="container">
+            <div class="search-container">
+                <input type="text" id="searchInput" class="search-input" placeholder="Search articles...">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+            <div class="blog-categories">
+                <button class="category-btn active" data-category="all">All</button>
+                <button class="category-btn" data-category="design">Design</button>
+                <button class="category-btn" data-category="development">Development</button>
+                <button class="category-btn" data-category="business">Business</button>
+                <button class="category-btn" data-category="tutorial">Tutorial</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Grid -->
+    <section class="blog-section">
+        <div class="container">
+            <div class="blog-grid">
+                <!-- Blog Post 1 -->
+                <article class="blog-card" data-category="design">
+                    <div class="blog-image">
+                        <img src="https://via.placeholder.com/400x250/e8f5e9/27ae60?text=Design+Trends" alt="Design Trends 2024">
+                        <span class="category-tag design">Design</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="date"><i class="fas fa-calendar"></i> March 15, 2024</span>
+                            <span class="reading-time"><i class="fas fa-clock"></i> 5 min read</span>
+                        </div>
+                        <h3><a href="#">Web Design Trends to Watch in 2024</a></h3>
+                        <p>Explore the latest design trends that are reshaping the web. From glassmorphism to bold typography, discover what's defining modern web design.</p>
+                        <div class="blog-tags">
+                            <span class="tag">Web Design</span>
+                            <span class="tag">Trends</span>
+                            <span class="tag">UI/UX</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 2 -->
+                <article class="blog-card" data-category="development">
+                    <div class="blog-image">
+                        <img src="https://via.placeholder.com/400x250/e8f5e9/27ae60?text=React+Best+Practices" alt="React Best Practices">
+                        <span class="category-tag development">Development</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="date"><i class="fas fa-calendar"></i> March 10, 2024</span>
+                            <span class="reading-time"><i class="fas fa-clock"></i> 8 min read</span>
+                        </div>
+                        <h3><a href="#">React Best Practices for 2024</a></h3>
+                        <p>Master the latest React patterns and best practices. Learn about hooks, performance optimization, and state management strategies.</p>
+                        <div class="blog-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Best Practices</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 3 -->
+                <article class="blog-card" data-category="business">
+                    <div class="blog-image">
+                        <img src="https://via.placeholder.com/400x250/e8f5e9/27ae60?text=Client+Relations" alt="Client Relations">
+                        <span class="category-tag business">Business</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="date"><i class="fas fa-calendar"></i> March 5, 2024</span>
+                            <span class="reading-time"><i class="fas fa-clock"></i> 6 min read</span>
+                        </div>
+                        <h3><a href="#">Building Strong Client Relationships</a></h3>
+                        <p>Learn how to establish trust, communicate effectively, and maintain long-term relationships with your clients in the digital industry.</p>
+                        <div class="blog-tags">
+                            <span class="tag">Business</span>
+                            <span class="tag">Communication</span>
+                            <span class="tag">Client Relations</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 4 -->
+                <article class="blog-card" data-category="tutorial">
+                    <div class="blog-image">
+                        <img src="https://via.placeholder.com/400x250/e8f5e9/27ae60?text=CSS+Tutorial" alt="CSS Grid Tutorial">
+                        <span class="category-tag tutorial">Tutorial</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="date"><i class="fas fa-calendar"></i> February 28, 2024</span>
+                            <span class="reading-time"><i class="fas fa-clock"></i> 10 min read</span>
+                        </div>
+                        <h3><a href="#">CSS Grid: A Complete Guide</a></h3>
+                        <p>Master CSS Grid with this comprehensive guide. Learn layout techniques, responsive design patterns, and practical examples for real-world projects.</p>
+                        <div class="blog-tags">
+                            <span class="tag">CSS</span>
+                            <span class="tag">Tutorial</span>
+                            <span class="tag">Frontend</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 5 -->
+                <article class="blog-card" data-category="development">
+                    <div class="blog-image">
+                        <img src="https://via.placeholder.com/400x250/e8f5e9/27ae60?text=Performance" alt="Web Performance">
+                        <span class="category-tag development">Development</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="date"><i class="fas fa-calendar"></i> February 20, 2024</span>
+                            <span class="reading-time"><i class="fas fa-clock"></i> 7 min read</span>
+                        </div>
+                        <h3><a href="#">Optimizing Web Performance</a></h3>
+                        <p>Discover techniques to speed up your website. From image optimization to code splitting, learn how to improve Core Web Vitals.</p>
+                        <div class="blog-tags">
+                            <span class="tag">Performance</span>
+                            <span class="tag">Optimization</span>
+                            <span class="tag">Core Web Vitals</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 6 -->
+                <article class="blog-card" data-category="design">
+                    <div class="blog-image">
+                        <img src="https://via.placeholder.com/400x250/e8f5e9/27ae60?text=Color+Psychology" alt="Color Psychology">
+                        <span class="category-tag design">Design</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="date"><i class="fas fa-calendar"></i> February 12, 2024</span>
+                            <span class="reading-time"><i class="fas fa-clock"></i> 6 min read</span>
+                        </div>
+                        <h3><a href="#">Color Psychology in Web Design</a></h3>
+                        <p>Understand how colors influence user behavior and emotions. Learn to choose color palettes that enhance your design and brand.</p>
+                        <div class="blog-tags">
+                            <span class="tag">Color Theory</span>
+                            <span class="tag">Psychology</span>
+                            <span class="tag">UX Design</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 7 -->
+                <article class="blog-card" data-category="business">
+                    <div class="blog-image">
+                        <img src="https://via.placeholder.com/400x250/e8f5e9/27ae60?text=Pricing+Strategy" alt="Pricing Strategy">
+                        <span class="category-tag business">Business</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="date"><i class="fas fa-calendar"></i> February 5, 2024</span>
+                            <span class="reading-time"><i class="fas fa-clock"></i> 5 min read</span>
+                        </div>
+                        <h3><a href="#">Developing a Winning Pricing Strategy</a></h3>
+                        <p>Learn how to price your services competitively while maximizing profit. Explore different pricing models and strategies for freelancers.</p>
+                        <div class="blog-tags">
+                            <span class="tag">Pricing</span>
+                            <span class="tag">Freelance</span>
+                            <span class="tag">Strategy</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 8 -->
+                <article class="blog-card" data-category="tutorial">
+                    <div class="blog-image">
+                        <img src="https://via.placeholder.com/400x250/e8f5e9/27ae60?text=Node.js+Guide" alt="Node.js Guide">
+                        <span class="category-tag tutorial">Tutorial</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="date"><i class="fas fa-calendar"></i> January 28, 2024</span>
+                            <span class="reading-time"><i class="fas fa-clock"></i> 12 min read</span>
+                        </div>
+                        <h3><a href="#">Getting Started with Node.js</a></h3>
+                        <p>A beginner-friendly guide to Node.js. Learn the basics, set up your environment, and build your first server-side application.</p>
+                        <div class="blog-tags">
+                            <span class="tag">Node.js</span>
+                            <span class="tag">Backend</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 9 -->
+                <article class="blog-card" data-category="development">
+                    <div class="blog-image">
+                        <img src="https://via.placeholder.com/400x250/e8f5e9/27ae60?text=Testing" alt="Testing Strategies">
+                        <span class="category-tag development">Development</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="date"><i class="fas fa-calendar"></i> January 20, 2024</span>
+                            <span class="reading-time"><i class="fas fa-clock"></i> 9 min read</span>
+                        </div>
+                        <h3><a href="#">Testing Strategies for Reliable Code</a></h3>
+                        <p>Master unit testing, integration testing, and end-to-end testing. Learn frameworks like Jest and Cypress for bulletproof applications.</p>
+                        <div class="blog-tags">
+                            <span class="tag">Testing</span>
+                            <span class="tag">Quality Assurance</span>
+                            <span class="tag">Jest</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter CTA -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Subscribe to My <span class="highlight">Newsletter</span></h2>
+                <p>Get the latest articles and insights delivered to your inbox</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>OualiCode</h4>
+                    <p>Creating digital experiences that inspire and engage.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Web Design</a></li>
+                        <li><a href="services.html">Development</a></li>
+                        <li><a href="services.html">Consulting</a></li>
+                        <li><a href="services.html">Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="mailto:hello@oualcode.com">hello@oualcode.com</a></li>
+                        <li><a href="tel:+1234567890">+1 (234) 567-890</a></li>
+                        <li>123 Design Street<br>Creative City, CC 12345</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 OualiCode. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
